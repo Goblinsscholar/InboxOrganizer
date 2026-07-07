@@ -1,0 +1,21 @@
+{
+  "Images": [
+    "jpg", "jpeg", "png", "gif", "bmp", "webp", "svg", "ico", "tiff", "tif"
+  ],
+  "Documents": [
+    "pdf", "doc", "docx", "ppt", "pptx", "xls", "xlsx", "txt", "md", "csv", "rtf"
+  ],
+  "Videos": [
+    "mp4", "avi", "mkv", "mov", "wmv", "flv", "webm"
+  ],
+  "Archives": [
+    "zip", "rar", "7z", "tar", "gz", "bz2", "xz"
+  ],
+  "Audio": [
+    "mp3", "wav", "flac", "aac", "ogg", "wma"
+  ],
+  "Code": [
+    "rs", "py", "js", "ts", "go", "c", "cpp", "h", "hpp", "java",
+    "css", "html", "sh", "bat", "ps1", "json", "xml", "yaml", "yml", "toml"
+  ]
+}

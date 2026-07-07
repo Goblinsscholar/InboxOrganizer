@@ -1,0 +1,40 @@
+# ── Rust Build Artifacts ──────────────────────────────────────
+/target
+**/*.rs.bk
+Cargo.lock
+
+# ── Compiled Binaries ─────────────────────────────────────────
+*.exe
+*.dll
+*.pdb
+*.exp
+*.lib
+
+# ── IDE & Editor ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*.swn
+*~
+*.orig
+*.class
+
+# ── OS Files ──────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+.DS_Store
+ehthumbs.db
+
+# ── Agent / Automation ────────────────────────────────────────
+.reasonix/
+reasonix.json
+
+# ── Environment & Secrets ─────────────────────────────────────
+.env
+.env.local
+*.env
+
+# ── Test Temp Dirs (user-created test folders) ────────────────
+test_*/
