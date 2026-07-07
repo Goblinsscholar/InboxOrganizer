@@ -79,8 +79,6 @@ cargo build --release
 
 安装后，在任意文件夹上右键，菜单中出现 **"整理 Inbox"**。
 
-![右键菜单示例](screenshots/context-menu.png)
-
 ### 3. 使用
 
 1. 打开你的 Inbox 文件夹
