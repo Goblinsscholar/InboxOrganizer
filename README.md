@@ -61,13 +61,13 @@ Inbox/
 ### 1. 下载/编译
 
 **下载 Release：**
-从 [Releases](../../releases) 页面下载 `InboxOrganizer.exe`，放到任意目录。
+从 [Releases](https://github.com/Goblinsscholar/InboxOrganizer/releases/tag/V1.0.0) 页面下载 `InboxOrganizer.rar`，放到任意目录。
 
 **或自行编译：**
 ```bash
 cargo build --release
 ```
-将 `target/release/InboxOrganizer.exe` 复制到任意目录。
+将 `target/release/InboxOrganizer.exe` 和配套脚本复制到任意目录。
 
 ### 2. 安装右键菜单
 
@@ -116,6 +116,17 @@ cargo build --release
   "Documents": ["pdf", "doc", "docx", "xlsx"]
 }
 ```
+## 扩展与自定义
+这个成品极简，是刻意为之 —— 遵循 Do One Thing Well 的设计理念。
+
+具体的整理逻辑还有很多可扩展的空间，简单列举几个方向：
+
+1. 根据最后打开时间划分陈旧文件 — 将超过 N 天未访问的文件移入 Archived/ 子目录。
+2. 再极端点，直接删除多久之前的文件 — 清理过期缓存文件，释放空间。
+3. 不看后缀，而是根据时间划分文件 — 例如将同一周内创建的文件归入同一个项目文件夹。
+4. 自定义更多嵌套规则 — 支持类似于 Images/Screenshots/、Documents/Reports/ 等多级分类。
+
+如果有兴趣或需求，欢迎 clone 本仓库，修改 config/extensions.json 的分类规则，或改动 src/ 下的 Rust 源码，编译出更适合你自己的版本。
 
 ---
 
